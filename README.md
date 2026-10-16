@@ -55,3 +55,5 @@ Open `viewer.html` in a text editor and search for `START OF TURBINE INFORMATION
 LM2500, LM6000, LMS100, and SPRINT are trademarks of their owners. This page is not an OEM drawing, an inspection limit, or a heat balance.
 
 The 3D view uses [Three.js](https://github.com/mrdoob/three.js) r170, included in the file under the MIT license. The license text is at the bottom of `viewer.html`.
+
+This project is released under the MIT License. See [LICENSE](LICENSE).
